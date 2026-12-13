@@ -19,4 +19,3 @@ Bien dich va chay (vi du bai 1, tren Windows):
     g++ bai01_dam_tren_gallon.cpp -o bai01_dam_tren_gallon.exe
     .\bai01_dam_tren_gallon.exe
 
-Luu do thuat toan nam trong thu muc luudo/.
